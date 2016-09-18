@@ -318,7 +318,23 @@
         <br><br>
         <table>
             <tr>
-                <th colspan="5">Tabela 1. Defeitos de requisitos e códigos</th>
+                <th colspan="5">Tabela 1. Defeitos de Requesitos</th>
+            </tr>
+            <tr>
+                <td><b>Categoria</b></td>
+                <td><b>Descrição</b></td>
+                <td><b>Severidade</b></td>
+            </tr>
+            <tr>
+                <td>Omissão</td>
+                <td>Qual o valor levado em consideração para a maquina? Ele sempre terá valores exatos, nunca com centavos</td>
+                <td>Grave</td>
+            </tr>
+        </table>
+        <br><br>
+        <table>
+            <tr>
+                <th colspan="5">Tabela 1. Defeitos de códigos</th>
             </tr>
             <tr>
                 <td><b>Classe</b></td>
