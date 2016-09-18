@@ -362,6 +362,76 @@
                 <td>Controle</td>
                 <td>Grave</td>
             </tr>
+            <tr>
+                <td>Troco</td>
+                <td>26 à 28</td>
+                <td>A condição do loop não muda quando este é acessado, causando u loop infinito</td>
+                <td>Controle</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Troco</td>
+                <td>31 à 33</td>
+                <td>A condição do loop não muda quando este é acessado, causando u loop infinito</td>
+                <td>Controle</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Troco</td>
+                <td>36 à 38</td>
+                <td>A condição do loop não muda quando este é acessado, causando u loop infinito</td>
+                <td>Controle</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Troco</td>
+                <td>41 à 43</td>
+                <td>A condição do loop não muda quando este é acessado, causando u loop infinito</td>
+                <td>Controle</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Troco</td>
+                <td>44</td>
+                <td>Há uma sobreposição de valores.</td>
+                <td>Computação</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Troco</td>
+                <td>61</td>
+                <td>Inicialização incorreta da variavel "i" usada para o for</td>
+                <td>Computação</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Troco</td>
+                <td>72</td>
+                <td>Inicialização incorreta da variavel "i" usada para o for</td>
+                <td>Computação</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Troco</td>
+                <td>82</td>
+                <td>Método utilizado apenas para invocar outro método</td>
+                <td>Excesso</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>PapelMoedaInvalidaException</td>
+                <td>Todos</td>
+                <td>Classe sem implementação</td>
+                <td>Comissão</td>
+                <td>Médio</td>
+            </tr>
+            <tr>
+                <td>SaldoInsuficienteException</td>
+                <td>Todos</td>
+                <td>Classe sem implementação</td>
+                <td>Comissão</td>
+                <td>Médio</td>
+            </tr>
         </table>
         <br><br>
         <b>4	 Referências</b>
