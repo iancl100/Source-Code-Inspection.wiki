@@ -318,30 +318,54 @@
         <br><br>
         <table>
             <tr>
-                <th colspan="2">Tabela 1. Defeitos de requisitos [Shull 1998].</th>
+                <th colspan="5">Tabela 1. Defeitos de requisitos e códigos</th>
             </tr>
             <tr>
-                <td><b>Tipos de Defeito</b></td>
+                <td><b>Classe</b></td>
+                <td><b>linha(s)</b></td>
                 <td><b>Descrição</b></td>
+                <td><b>Classificação</b></td>
+                <td><b>Severidade</b></td>
             </tr>
             <tr>
-                <td>Omissão</td>
-                <td>Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software. </td>
+                <td>Ticket Machine</td>
+                <td>24</td>
+                <td>Valor determinado incorreto. Deveria ser digitado a variavel "i" ao invés de uma posição de vetor fixa.</td>
+                <td>Dados</td>
+                <td>Grave</td>
             </tr>
             <tr>
-                <td>Ambiguidade </td>
-                <td>Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software. </td>
+                <td>Ticket Machine</td>
+                <td>39</td>
+                <td>Retorne de método incorreto</td>
+                <td>Dados</td>
+                <td>Grave</td>
             </tr>
             <tr>
+                <td>Ticket Machine</td>
+                <td>40</td>
+                <td>Não há verificação de troco e nem há garantia de troco</td>
+                <td>Comissão</td>
+                <td>Médio</td>
             </tr>
             <tr>
+                <td>Troco</td>
+                <td>16 à 18</td>
+                <td>A condição do loop não muda quando este é acessado, causando u loop infinito</td>
+                <td>Controle</td>
+                <td>Grave</td>
             </tr>
             <tr>
+                <td>Troco</td>
+                <td>21 à 23</td>
+                <td>A condição do loop não muda quando este é acessado, causando u loop infinito</td>
+                <td>Controle</td>
+                <td>Grave</td>
             </tr>
         </table>
         <br><br>
         <b>4	 Referências</b>
         <br><br>
         <p style="text-align: justify;">Pötter, H.; Schots, M. , 2011. InspectorX: <i>Um Jogo para o Aprendizado em Inspeção de Software.</i> Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
-        Jones, C., 2009. <i>Software Engineering Best Practices,</i> McGraw-Hill Inc., New York, USA.
-        Shull, F., 1998. <i>Developing Techniques for Using Software Documents: A Series of Empirical Studies,</i> Ph.D. Thesis, University of Maryland, College Park.</p>
+            Jones, C., 2009. <i>Software Engineering Best Practices,</i> McGraw-Hill Inc., New York, USA.
+            Shull, F., 1998. <i>Developing Techniques for Using Software Documents: A Series of Empirical Studies,</i> Ph.D. Thesis, University of Maryland, College Park.</p>
