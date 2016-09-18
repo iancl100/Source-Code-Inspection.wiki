@@ -318,7 +318,7 @@
         <br><br>
         <table>
             <tr>
-                <th colspan="5">Tabela 1. Defeitos de Requesitos</th>
+                <th colspan="3">Tabela 1. Defeitos de Requesitos</th>
             </tr>
             <tr>
                 <td><b>Categoria</b></td>
@@ -329,6 +329,61 @@
                 <td>Omissão</td>
                 <td>Qual o valor levado em consideração para a maquina? Ele sempre terá valores exatos, nunca com centavos</td>
                 <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Fato incorreto</td>
+                <td>O caso de uso Solicitar troco não tem de ser  solicitado direto pelo cliente, mas sim ser algo automático que deve acontecer logo após a conclusão do caso de uso solicitar bilhete.</td>
+                <td>Médio</td>
+            </tr>
+            <tr>
+                <td>informação estranha</td>
+                <td>Informação irrelevante, ação do sistema não necessária.</td>
+                <td>Leve</td>
+            </tr>
+            <tr>
+                <td>Fato incorreto</td>
+                <td>O usuário pode solicitar mais de um bilhete por vez, desde que o valor em saldo seja suficiente para pagar o sistema pode aceitar a impressão de mais de um ticket</td>
+                <td>Média</td>
+            </tr>
+            <tr>
+                <td>Fato incorreto</td>
+                <td>O troco não deve ser solicitado pelo cliente. O troco deve ser devolvido imediatamente após a finalização da impressão, para evitar que o cliente esqueça de retirar seu dinheiro da maquina.</td>
+                <td>Média</td>
+            </tr>
+            <tr>
+                <td>Fato incorreto</td>
+                <td>O sistema deve ter disponível dinheiro para a devolução do troco, antes que ele inicie este caso de uso.</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Fato incorreto</td>
+                <td>Caso o valor do ticket não seja exato, a maquina deveria ser capaz de aceitar também moedas, para devolver corretamente o valor do troco.</td>
+                <td>Grave</td>
+            </tr>
+            <tr>
+                <td>Inconsistência</td>
+                <td>Se o sistema acabou de zerar o valor não existiria necessidade de informar sempre o saldo zerado.</td>
+                <td>Médio</td>
+            </tr>
+            <tr>
+                <td>Omissão</td>
+                <td>Após a conclusão deste caso de uso, ou mesmo na finalização deste, o sistema deveria armazenar o total arrecado de toda a operação realizada por este cliente.</td>
+                <td>Médio</td>
+            </tr>
+            <tr>
+                <td>Fato Incorreto ou Ambiguidade ( Ou a informação esta incorreta quanto ao modelo de negocio ou a palavra “valor” esta levando a uma interpretação incorreta.</td>
+                <td>O sistema não deve solicitar o valor do ticket, mas sim a quantidade de bilhetes que o cliente deseja adquirir e o sistema valida isso quanto ao saldo.</td>
+                <td>Médio</td>
+            </tr>
+            <tr>
+                <td>Fato incorreto</td>
+                <td>As informações de retorno dos diagramas de sequencia são extremamente vagas ou até incorretas.</td>
+                <td>Médio</td>
+            </tr>
+            <tr>
+                <td>Omissão</td>
+                <td>Deve-se sempre realizar os diagramas de sequencia também dos fluxos alternativos.</td>
+                <td>Leve</td>
             </tr>
         </table>
         <br><br>
