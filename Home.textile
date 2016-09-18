@@ -1,0 +1,126 @@
+<b>1	Engenharia de Requisitos</b>
+
+        As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
+        <br>
+        <b>1.1	Catálogo dos Atores</b>
+        <table>
+            <tr>
+                <td>Ator</td>
+                <td>Descrição</td>
+            </tr>
+            <tr>
+                <td>Cliente</td>
+                <td>Usuário da máquina de vender bilhetes.</td>
+            </tr>
+        </table>
+        <br>
+        <b>1.2	Diagrama dos Casos de Uso</b>
+        <br>
+        <img src="http://image.prntscr.com/image/539f7be4e1824bc5b4b11f40c2755685.png">
+        <br>
+        <b>1.3	Especificação dos Casos de Uso</b>
+        <br>
+        <b>1.3.1	CSU01 – Inserir dinheiro</b>
+        <br>
+        <table>
+            <tr>
+                <td><b>Identificador</b></td>
+                <td>CSU01</td>
+            </tr>
+            <tr>
+                <td><b>Nome</b></td>
+                <td>Inserir dinheiro</td>
+            </tr>
+            <tr>
+                <td><b>Atores</b></td>
+                <td>Cliente</td>
+            </tr>
+            <tr>
+                <td><b>Sumário</b></td>
+                <td>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.</td>
+            </tr>
+            <tr>
+                <td><b>Complexidade</b></td>
+                <td>Média</td>
+            </tr>
+            <tr>
+                <td><b>Regras de Negócio</b></td>
+                <td>N/D</td>
+            </tr>
+            <tr>
+                <td><b>Pré-condições</b></td>
+                <td>N/D</td>
+            </tr>
+            <tr>
+                <td><b>Pós-Condições</b></td>
+                <td>O valor inserido é adicionado ao saldo total disponível.</td>
+            </tr>
+            <tr>
+                <td><b>Pontos de Inclusão</b></td>
+                <td>N/D</td>
+            </tr>
+            <tr>
+                <td><b>Pontos de Extensão</b></td>
+                <td>N/D</td>
+            </tr>
+        </table>
+        <br>
+        <table>
+            <tr>
+                <th colspan="2">Fluxo Principal</th>
+            </tr>
+            <tr>
+                <td><b>Ações do Ator</b></td>	
+                <td><b>Ações do Sistema</b></td>
+            </tr>
+            <tr>
+                <td>1. O Cliente insere uma nota de papel-moeda.</td>
+                <td>                 </td>
+            </tr>
+            <tr>
+                <td>                 </td>
+                <td>2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.</td>
+            </tr>
+            <tr>
+                <td>                 </td>
+                <td>3. O Sistema valida a nota de papel-moeda inserida.</td>
+            </tr>
+            <tr>
+                <td>                 </td>
+                <td>4. O Sistema adiciona o valor ao saldo disponível.</td>
+            </tr>
+            <tr>
+                <td>                 </td>
+                <td>5. O Sistema informa que a nota de papel-moeda foi aceita.</td>
+            </tr>
+            <tr>
+                <td>                 </td>
+                <td>6. O sistema informa o saldo atual. Caso de Uso é encerrado.</td>
+            </tr>
+        </table>
+        <br>
+        <table>
+            <tr>
+                <th colspan="2"><b>Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.</b></th>
+            </tr>
+            <tr>
+                <td><b>Ações do Ator</b></td>	
+                <td><b>Ações do Sistema</b></td>
+            </tr>
+            <tr>
+                <td>                 </td>
+                <td>1. O Sistema devolve a nota de papel-moeda.</td>
+            </tr>
+            <tr>
+                <td>                 </td>
+                <td>2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.</td>
+            </tr>
+            <tr>
+                <td>3. O Cliente retira a nota de papel-moeda.</td>
+                <td>                 </td>
+            </tr>
+            <tr>
+                <td>                 </td>
+                <td>4. Volta ao passo 6 do Fluxo Principal.</td>
+            </tr>
+        </table>
