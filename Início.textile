@@ -203,7 +203,7 @@
             </tr>
             <tr>
                 <td>                 </td>
-                <td>. O Sistema informa que o saldo é insuficiente.</td>
+                <td>1. O Sistema informa que o saldo é insuficiente.</td>
             </tr>
             <tr>
                 <td>2. Volta ao passo 3 do Fluxo Principal.</td>
